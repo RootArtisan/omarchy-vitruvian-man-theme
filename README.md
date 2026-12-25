@@ -56,3 +56,5 @@ omarchy theme remove vitruvian-man
 - Changes: cropped, ink strengthened, paper toned warmer and continued to the sides, lines animated. The picture and the film are shared under the same license, CC BY-SA 4.0.
 - The drawing was not generated with AI. The program that moves its lines was written with AI.
 - Colors by [@root.artisan](https://www.instagram.com/root.artisan/).
+
+See this theme in motion, and our other themes: [rootartisan.com](https://rootartisan.com/vitruvian-man)
