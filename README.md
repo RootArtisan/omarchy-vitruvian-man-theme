@@ -4,6 +4,8 @@ A warm Omarchy theme with dark windows: Leonardo's own drawing, on its old paper
 
 ![The still picture](backgrounds/1-vitruvian-man.jpg)
 
+[Watch the film, with sound (43 seconds, 4K)](https://youtu.be/G13Ze6EFvM8)
+
 ![The theme in use](preview.png)
 
 ## The moving background
